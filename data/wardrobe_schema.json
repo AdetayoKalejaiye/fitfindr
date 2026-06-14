@@ -1,0 +1,20 @@
+{
+  "description": "Schema for a user's wardrobe passed to suggest_outfit. The wardrobe is an object with a 'style_summary' string and an 'items' list. Each item describes one piece the user already owns.",
+  "wardrobe": {
+    "style_summary": "string — one-line description of the user's overall aesthetic, e.g. 'baggy 90s grunge with chunky shoes'",
+    "items": [
+      {
+        "category": "string — one of: top, bottom, outerwear, shoes, dress, accessory",
+        "description": "string — short human description of the piece",
+        "colors": ["string", "..."],
+        "style_tags": ["string", "..."]
+      }
+    ]
+  },
+  "example_item": {
+    "category": "bottom",
+    "description": "medium-wash wide-leg jeans",
+    "colors": ["blue"],
+    "style_tags": ["baggy", "denim", "90s"]
+  }
+}
