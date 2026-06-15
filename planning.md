@@ -1,6 +1,6 @@
 # FitFindr — planning.md
 
-## Overview / A Complete Interaction
+## Overview 
 
 FitFindr is a multi-tool agent that takes a natural-language thrifting request,
 finds a matching secondhand listing, suggests how to wear it against the user's
